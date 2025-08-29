@@ -7,7 +7,7 @@ function App() {
     <>
      <Router>
       <Routes>
-        <Route path="/" element={<Home />}></Route>
+        <Route path="/indecx-frontend-challenge" element={<Home />}></Route>
       </Routes>
      </Router>
     </> 
